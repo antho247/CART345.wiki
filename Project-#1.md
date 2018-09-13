@@ -1,4 +1,4 @@
-# DB 1.0 
+# DB 1.2 
 
 ## Letter Chosen: 'A'
 
