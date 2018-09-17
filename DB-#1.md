@@ -8,25 +8,37 @@ _Given it's the first letter of my first name, I have always been intrigued by t
 
 _**Astral Media**_
 
+![](https://github.com/antho247/CART345/blob/master/Astral.png)
+
 _Located on a billboard in the metro, is where I noticed the company's logo. Being a simple lowercase 'a', it was interesting to me the colours and shapes used to form this letter. Respecting the original letter shape, the letter's inside fill is what stands out. At first glance, the white separation along with the colours give it a 'geometric' aspect which in itself sparks an interesting pattern._
 
 _**Ardene**_
+
+![](https://github.com/antho247/CART345/blob/master/Ardene.png)
 
 _Located downtown Montreal in the Eaton Center mall, the first letter of the logo being a capital 'A', was interesting given its simplicity. The letter not formed up of a complex font or have any difficult legibility, the letter is at its simplest form but with the left side angled much more towards the rest of the logo (to the right). Personally, a simple change as such makes a much more memorable logo and could be effective enough to have the letter on its own. In addition, the colour pink chosen as a fill, also represents what the brand represents; young women's fashion._
 
 _**Aveda**_
 
+![](https://github.com/antho247/CART345/blob/master/Aveda.png)
+
 _Located downtown Montreal at the corner of St-Catherine/McGill College, both letters 'A' in this logo are also used in capitals and are also used in a simpler font, as well as are effective in this way. The letter's overall arch utilizes well the sharpness that the character can have making all of its points triangular. The most minimalist part uses a simple circle as a replacement of the center line between the arch. Interestingly, by doing so one can easily understand that this is the letter 'A' although adopts a very minimalist look that one can remember._
 
 _**Canon**_
+
+![](https://github.com/antho247/CART345/blob/master/Ardene.png)
 
 _Seen while wandering around in BestBuy, the letter 'a' used in here is not the primary letter seen and is in lowercase form, though is used in a unique font. Specifically, the font is very legible although adds sharp triangles to the all the top points of each letter. In this case, as if the top point of the lowercase 'a' was slashed by a knife. The character itself also has a very unique form; wider at the bottom and thinner at the top. The circular empty spot in the center is also not properly centred giving it a 'loose' feel._
 
 _**EA**_
 
+![](https://github.com/antho247/CART345/blob/master/EA.png)
+
 _Seen while also wandering around in a BestBuy store, this 'A' is in used in capital form. Though used in a simple two letter logo, the character stands out a lot. Once again using sharp angles, the letter is attached the 'E' as one long line, as if the 'E' and 'A' were a shape together. The line in the middle of the arch is also cut halfway not connecting the two parts. Once again, using a minimalist design in an effective way._
 
 _**Aritzia**_
+
+![](https://github.com/antho247/CART345/blob/master/Aritzia.jpg)
 
 _Seen downtown Montreal, the old logo used the represent this brand was in lowercase form as well as with a cursive font. Interestingly, even though the first letter 'a' was in lowercase it was lager than the rest of the logo the imitate that of an uppercase letter. Also, being in cursive set out a mood for what the brand represents; which is unique fashion for young women as well as older. Gives it a sort of surprise feel._
 
