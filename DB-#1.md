@@ -26,7 +26,7 @@ _Located downtown Montreal at the corner of St-Catherine/McGill College, both le
 
 _**Canon**_
 
-![](https://github.com/antho247/CART345/blob/master/Ardene.png)
+![](https://github.com/antho247/CART345/blob/master/Canon.png)
 
 _Seen while wandering around in BestBuy, the letter 'a' used in here is not the primary letter seen and is in lowercase form, though is used in a unique font. Specifically, the font is very legible although adds sharp triangles to the all the top points of each letter. In this case, as if the top point of the lowercase 'a' was slashed by a knife. The character itself also has a very unique form; wider at the bottom and thinner at the top. The circular empty spot in the center is also not properly centred giving it a 'loose' feel._
 
