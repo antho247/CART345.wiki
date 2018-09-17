@@ -34,6 +34,8 @@ _Seen downtown Montreal, the old logo used the represent this brand was in lower
 
 ## "These Poems"
 
+### 1
+
 ![](https://github.com/antho247/CART345/blob/master/Poem_1.png)
 
 _For this treatment, I decided to make the make the poem harder to read as the text goes on. Upon reading it, I found the poem harder to understand, didnt seem to understand the message but seemed to be overall be sad. Therefore, I decided to make the text fade as the reader progresses through the poem. This way its seems as though the woman in the poem sort of fades away._
