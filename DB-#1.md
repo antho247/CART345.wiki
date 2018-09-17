@@ -40,9 +40,13 @@ _Seen downtown Montreal, the old logo used the represent this brand was in lower
 
 _For this treatment, I decided to make the make the poem harder to read as the text goes on. Upon reading it, I found the poem harder to understand, didnt seem to understand the message but seemed to be overall be sad. Therefore, I decided to make the text fade as the reader progresses through the poem. This way its seems as though the woman in the poem sort of fades away._
 
+### 2
+
 ![](https://github.com/antho247/CART345/blob/master/Poem_2.png)
 
 _In this next treatment, I seemed to have noticed a lot of words that reflected violence which also added to the way the text seemed to be the final words of someone. Therefore, i added scratches mixed in through the text and gave it a cursive font, as though it was hand written and damaged._
+
+### 3
 
 ![](https://github.com/antho247/CART345/blob/master/Poem_3.png)
 
