@@ -29,3 +29,19 @@ _Seen while also wandering around in a BestBuy store, this 'A' is in used in cap
 _**Aritzia**_
 
 _Seen downtown Montreal, the old logo used the represent this brand was in lowercase form as well as with a cursive font. Interestingly, even though the first letter 'a' was in lowercase it was lager than the rest of the logo the imitate that of an uppercase letter. Also, being in cursive set out a mood for what the brand represents; which is unique fashion for young women as well as older. Gives it a sort of surprise feel._
+
+# DB 1.4
+
+## "These Poems"
+
+![](https://github.com/antho247/CART345/blob/master/Poem_1.png)
+
+_For this treatment, I decided to make the make the poem harder to read as the text goes on. Upon reading it, I found the poem harder to understand, didnt seem to understand the message but seemed to be overall be sad. Therefore, I decided to make the text fade as the reader progresses through the poem. This way its seems as though the woman in the poem sort of fades away._
+
+![](https://github.com/antho247/CART345/blob/master/Poem_2.png)
+
+_In this next treatment, I seemed to have noticed a lot of words that reflected violence which also added to the way the text seemed to be the final words of someone. Therefore, i added scratches mixed in through the text and gave it a cursive font, as though it was hand written and damaged._
+
+![](https://github.com/antho247/CART345/blob/master/Poem_3.png)
+
+_Once again, noticing these many words that reflect violence, I decided to choose only these and make them stand out/put them in red. I also wanted to give these words a context, therefore I added some additional words in white. All on a black background, I find it interesting to read this poem with only selected words standing out/being visible. The result is a completely different interpretation of the poem.
