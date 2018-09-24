@@ -1,3 +1,4 @@
 Welcome to the CART345 wiki/blog!
 
 - [DB 1.0](https://github.com/antho247/CART345/wiki/DB-%231)
+- [DB 2.0](https://github.com/antho247/CART345/wiki/DB-%231)
