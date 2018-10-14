@@ -8,7 +8,11 @@ _This piece by Guillou is a two minute kinetic/motion typography piece about dar
 # DB 2.2 CREATE
 
 _Focus on Nothing, 2018_
+
 _3D Modelling and Animation_ 
+
 _Blender, Adobe Premiere Pro_
+
+[Watch Here](https://vimeo.com/295076832)
 
 _In brief, this piece explores the relationship between the text and the environment its submerged in. More so, it explores how animation and transformation can communicate message. The text in this piece uses the font 'Proxima Nova' because of the plain yet modern design it owns. The bubble-filled tunnel is used to display the distraction one can have with such simple objects such as 'bouncy-balls' therefore, it can become difficult to focus on something._
