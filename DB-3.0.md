@@ -5,7 +5,7 @@
 
 [Play Here](http://glia.ca/2013/unity/) - Does not work on Google Chrome browser
 
-![](https://github.com/antho247/CART345/blob/master/Logo_board.png)
+![](https://github.com/antho247/CART345/blob/master/AngrySeq.png)
 
 _This piece explores the use of an open-world videogame concept as well as the use of some contextually ‘negative’ words or sentences as apart of the map itself. More so, the game itself is not much of a ‘game’ in the sense that there doesn’t seem to have an end-goal or a win/lose aspect, rather its more about freely wondering the map and appreciating and experiencing the words on display. Interestingly, the entire map is made of different words or phrases that don’t have much context, seems like they were grabbed out of a sentence, and most importantly all link to ‘negativity’. Some of these words include; “will kill cruelty, remember dismember tender brand gore process, tornado trigger, etc. A lot of these words singled out, alone, don’t necessarily relate to angriness, although placed with other words seem to give it more meaning to the theme and therefore more negativity or ‘angriness’. Aesthetically, the font and overall layout of the text also add to the pieces’ overall theme. With a neon red text color and short aligned phrases copied and pasted multiple times in the same area, you get this feeling as though you were experiencing someone’s emotions, possibly someone with schizophrenia because of the amount of repetition and context irrelevancy.  In relevance to interaction, the piece is does a good job with the first person option, the users can then get a better look at certain text. Although in this camera view, I noticed the game is difficult to interact with, difficult to control the players’ movement. Perhaps this is a part of the experience._
 
@@ -14,7 +14,7 @@ _This piece explores the use of an open-world videogame concept as well as the u
 
 [Play Here](http://glia.ca/2013/unity/) - Does not work on Google Chrome browser
 
-![](https://github.com/antho247/CART345/blob/master/Logo_board.png)
+![](https://github.com/antho247/CART345/blob/master/RootCampSeq.png)
 
 _This piece englobes the same idea of an open-world experience similar to that of a videogame although once again does not seem to include a win/lose factor. The game posses a theme similar to a war game or hunting game. Upon first trial/ interaction with the game, text is a little more difficult to find. Afterwards one can easily see the words displayed in the sky. What’s interesting about this piece is the text is very subtle, seems to blend in to objects where text would normally occupy that space. When carefully reading the text, you understand they have a deeper meaning. Some of the text includes; “If we do not love, we would not kill” and “If we did not play, games would not exist” and “Nothing exists beyond the game, nothing beyond can be perceived”. Its interesting to see where some of the texts lies in the game as well, along the fence, in the sky, on the wall, all areas that have a correlation between the words meaning and the object the text is placed on. This allows for an interaction with objects that most would not interact with in a regular environment/game. More so, the military/hunting theme plays with the meaning of the phrases. The way they are written and the font that is used is almost like the player receives orders when they read the text. Assertive, event though there is no action required._
 
