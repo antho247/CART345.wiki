@@ -10,5 +10,7 @@ _This piece explores the use of an open-world videogame concept as well as the u
 
 ### Root Camp by David (Jhave) Johnston
 
+[Play Here](http://glia.ca/2013/unity/) - Does not work on Google Chrome browser
+
 _This piece englobes the same idea of an open-world experience similar to that of a videogame although once again does not seem to include a win/lose factor. The game posses a theme similar to a war game or hunting game. Upon first trial/ interaction with the game, text is a little more difficult to find. Afterwards one can easily see the words displayed in the sky. What’s interesting about this piece is the text is very subtle, seems to blend in to objects where text would normally occupy that space. When carefully reading the text, you understand they have a deeper meaning. Some of the text includes; “If we do not love, we would not kill” and “If we did not play, games would not exist” and “Nothing exists beyond the game, nothing beyond can be perceived”. Its interesting to see where some of the texts lies in the game as well, along the fence, in the sky, on the wall, all areas that have a correlation between the words meaning and the object the text is placed on. This allows for an interaction with objects that most would not interact with in a regular environment/game. More so, the military/hunting theme plays with the meaning of the phrases. The way they are written and the font that is used is almost like the player receives orders when they read the text. Assertive, event though there is no action required._
 
