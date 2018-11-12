@@ -18,3 +18,13 @@ _This piece explores the use of an open-world videogame concept as well as the u
 
 _This piece englobes the same idea of an open-world experience similar to that of a videogame although once again does not seem to include a win/lose factor. The game posses a theme similar to a war game or hunting game. Upon first trial/ interaction with the game, text is a little more difficult to find. Afterwards one can easily see the words displayed in the sky. What’s interesting about this piece is the text is very subtle, seems to blend in to objects where text would normally occupy that space. When carefully reading the text, you understand they have a deeper meaning. Some of the text includes; “If we do not love, we would not kill” and “If we did not play, games would not exist” and “Nothing exists beyond the game, nothing beyond can be perceived”. Its interesting to see where some of the texts lies in the game as well, along the fence, in the sky, on the wall, all areas that have a correlation between the words meaning and the object the text is placed on. This allows for an interaction with objects that most would not interact with in a regular environment/game. More so, the military/hunting theme plays with the meaning of the phrases. The way they are written and the font that is used is almost like the player receives orders when they read the text. Assertive, event though there is no action required._
 
+## DB 3.2 Make It
+
+
+
+## DB 3.3 Make It Extended (Final)
+
+[Play Here]()
+
+_This piece is an interactive walk-through environment that allows the users to interact with text in an interesting way. In detail, the words portrayed are 'Sadness' and 'Darkness' in which the user can push away into the air or click on them and watch them blackout and become see-through, no longer capable of interaction. The idea behind this was to get the user to visualize feelings while interacting with the piece. Setting a dark and gloomy mood, the word 'Mirror' reflecting both words acts a representative of how one word can mirror off the other, the rest is up for interpretation. The medium used for this piece includes blender for 3D words, and Unity 3D for visuals and programming. Music taken off freesounds.org._ 
+
