@@ -20,7 +20,7 @@ _This piece englobes the same idea of an open-world experience similar to that o
 
 ## DB 3.2 Make It
 
-[Download Concept Here](https://drive.google.com/file/d/1IQ0SgZ2TK2Li1nUwo3tASjRdYWDZDs8v/view?usp=sharing)_(Mac Build)_
+[Download Here](https://drive.google.com/file/d/1IQ0SgZ2TK2Li1nUwo3tASjRdYWDZDs8v/view?usp=sharing)_(Mac Build)_
 
 ![](https://github.com/antho247/CART345/blob/master/Darkness_V1_photo1.png)
 ![](https://github.com/antho247/CART345/blob/master/Darkness_V1_photo2.png)
@@ -34,7 +34,12 @@ _This concept of the final product explores this gloomy-like water environment i
 
 [Mac Build Download](https://drive.google.com/file/d/1jgcKoE5IXY31N5wvrDWaGB6z20wkc8C3/view?usp=sharing)_(Recommended)_
 
-
+![](https://github.com/antho247/CART345/blob/master/Darkness_V2_p1.png)
+![](https://github.com/antho247/CART345/blob/master/Darkness_V2_p2.png)
+![](https://github.com/antho247/CART345/blob/master/Darkness_V2_p3.png)
+![](https://github.com/antho247/CART345/blob/master/Darkness_V2_p4.png)
+![](https://github.com/antho247/CART345/blob/master/Darkness_V2_p5.png)
+![](https://github.com/antho247/CART345/blob/master/Darkness_V2_p6.png)
 
 _This piece is an interactive walk-through environment that allows the users to interact with text in an interesting way. In detail, the words portrayed are 'Sadness' and 'Darkness' in which the user can push away into the air or click on them and watch them blackout and become see-through, no longer capable of interaction. The idea behind this was to get the user to visualize feelings while interacting with the piece. Setting a dark and gloomy mood, the word 'Mirror' reflecting both words acts a representative of how one word can mirror off the other, the rest is up for interpretation. The medium used for this piece includes blender for 3D words, and Unity 3D for visuals and programming. Music taken off freesounds.org._ 
 
