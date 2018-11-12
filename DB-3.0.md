@@ -20,6 +20,9 @@ _This piece englobes the same idea of an open-world experience similar to that o
 
 ## DB 3.2 Make It
 
+[Download Concept Here](https://drive.google.com/file/d/1IQ0SgZ2TK2Li1nUwo3tASjRdYWDZDs8v/view?usp=sharing)_(Mac Build)_
+
+_This concept of the final product explores this gloomy-like water environment in which the user can walk around and discover. More so, the piece will have interaction with 3D text in a possible dissolve on click or perhaps fade away when the user clicks on the letters. The words themselves are not yet established although will reflect the environment they are in, the mood of the this 'water world' and any feeling attached to it. The interactive environment will be made in Unity and Blender._ 
 
 
 ## DB 3.3 Make It Extended (Final)
